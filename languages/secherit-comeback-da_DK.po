@@ -1,0 +1,934 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Secherit Comeback\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: secherit-comeback\n"
+
+msgid "Open Comeback"
+msgstr "Åbn Comeback"
+
+msgid "Comeback"
+msgstr "Comeback"
+
+msgid "Sending…"
+msgstr "Sender…"
+
+msgid "Read %1$s of %2$s orders"
+msgstr "Har læst %1$s af %2$s ordrer"
+
+msgid "At risk"
+msgstr "I fare"
+
+msgid "Lost"
+msgstr "Tabt"
+
+msgid "Loyal"
+msgstr "Loyal"
+
+msgid "New"
+msgstr "Ny"
+
+msgid "One-time"
+msgstr "Engangskøber"
+
+msgid "You do not have permission to view this page."
+msgstr "Du har ikke adgang til at se denne side."
+
+msgid "Overview"
+msgstr "Overblik"
+
+msgid "Customers"
+msgstr "Kunder"
+
+msgid "Email & settings"
+msgstr "E-mail og indstillinger"
+
+msgid "Premium preview"
+msgstr "Premium-forhåndsvisning"
+
+msgid "You do not have permission to do this."
+msgstr "Du har ikke tilladelse til at gøre dette."
+
+msgid "Comeback is ready."
+msgstr "Comeback er klar."
+
+msgid "See which customers are about to stop buying in under a minute."
+msgstr "Se på under et minut, hvilke kunder der er ved at stoppe med at købe."
+
+msgid "Get started"
+msgstr "Kom i gang"
+
+msgid "Comeback: customers to win back"
+msgstr "Comeback: kunder at vinde tilbage"
+
+msgid "there"
+msgstr "du"
+
+msgid ""
+"As a thank you, here is %1$s off your next order with the code %2$s. It is "
+"personal to you and valid for %3$d days."
+msgstr ""
+"Som tak får du %1$s rabat på din næste ordre med koden %2$s. Den er "
+"personlig og gælder i %3$d dage."
+
+msgid "Visit the shop"
+msgstr "Gå til butikken"
+
+msgid "You receive this email because you have ordered from us before. %s"
+msgstr "Du modtager denne e-mail, fordi du har handlet hos os før. %s"
+
+msgid "Do not send me these emails"
+msgstr "Send mig ikke disse e-mails"
+
+msgid "Comeback win-back coupon for %s"
+msgstr "Comeback-rabatkode til %s"
+
+msgid "This customer has no valid email address."
+msgstr "Kunden har ikke en gyldig e-mailadresse."
+
+msgid "This customer has asked not to receive these emails."
+msgstr "Kunden har bedt om ikke at få disse e-mails."
+
+msgid ""
+"WordPress could not send the email. Check that your site can send email, for"
+" example with an SMTP plugin."
+msgstr ""
+"WordPress kunne ikke sende e-mailen. Tjek at dit website kan sende e-mails, "
+"fx med et SMTP-plugin."
+
+msgid "Your user account has no valid email address."
+msgstr "Din brugerkonto har ikke en gyldig e-mailadresse."
+
+msgid "[Test] %s"
+msgstr "[Test] %s"
+
+msgid ""
+"This is a test sent to you. The coupon code is an example and does not work."
+msgstr ""
+"Dette er en test sendt til dig. Rabatkoden er et eksempel og virker ikke."
+
+msgid ""
+"WordPress could not send the test email. Your site may not be able to send "
+"email yet. Installing an SMTP plugin, such as WP Mail SMTP, usually fixes "
+"this."
+msgstr ""
+"WordPress kunne ikke sende test-e-mailen. Dit website kan måske ikke sende "
+"e-mails endnu. Et SMTP-plugin, fx WP Mail SMTP, løser det som regel."
+
+msgid "This link is not valid."
+msgstr "Linket er ikke gyldigt."
+
+msgid "Unsubscribe"
+msgstr "Afmeld"
+
+msgid ""
+"You will not receive these emails from us again. Your orders and account are"
+" not affected."
+msgstr ""
+"Du får ikke disse e-mails fra os igen. Dine ordrer og din konto påvirkes "
+"ikke."
+
+msgid "Back to the shop"
+msgstr "Tilbage til butikken"
+
+msgid "You are unsubscribed"
+msgstr "Du er afmeldt"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Best customers"
+msgstr "Bedste kunder"
+
+msgid "Export CSV"
+msgstr "Eksportér CSV"
+
+msgid "Customer"
+msgstr "Kunde"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Orders"
+msgstr "Ordrer"
+
+msgid "Spent"
+msgstr "Købt for"
+
+msgid "Last order"
+msgstr "Seneste ordre"
+
+msgid "Win-back"
+msgstr "Vind tilbage"
+
+msgid "Unsubscribed"
+msgstr "Afmeldt"
+
+msgid ""
+"Only do this if the customer has asked to receive these emails again. "
+"Continue?"
+msgstr ""
+"Gør kun dette, hvis kunden har bedt om at få disse e-mails igen. Fortsæt?"
+
+msgid "Undo"
+msgstr "Fortryd"
+
+msgid "Won back · %s"
+msgstr "Vundet tilbage · %s"
+
+msgid "Emailed %s"
+msgstr "Mailet %s"
+
+msgid "Win back"
+msgstr "Vind tilbage"
+
+msgid "Showing the first 200. Export CSV to see everyone."
+msgstr "Viser de første 200. Eksportér CSV for at se alle."
+
+msgid "No customers in this group."
+msgstr "Ingen kunder i denne gruppe."
+
+msgid "Customer not found."
+msgstr "Kunden blev ikke fundet."
+
+msgid "Back"
+msgstr "Tilbage"
+
+msgid "Usually orders every"
+msgstr "Køber normalt hver"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s dag"
+msgstr[1] "%s dage"
+
+msgid "Order #%d"
+msgstr "Ordre #%d"
+
+msgid "Previous win-back emails"
+msgstr "Tidligere e-mails"
+
+msgid ""
+"A personal coupon (%1$s, single use, valid for %2$d days, only for this "
+"email address) is created when you send."
+msgstr ""
+"En personlig rabatkode (%1$s, kan bruges én gang, gælder i %2$d dage, kun "
+"til denne e-mailadresse) oprettes, når du sender."
+
+msgid "Send to %s"
+msgstr "Send til %s"
+
+msgid "Send a test to me"
+msgstr "Send en test til mig"
+
+msgid "Edit the email text"
+msgstr "Ret e-mailens tekst"
+
+msgid ""
+"Tip: send a test to yourself (%s) first. Many websites cannot send email "
+"reliably until an SMTP plugin is set up."
+msgstr ""
+"Tip: send først en test til dig selv (%s). Mange websites kan ikke sende "
+"e-mails pålideligt, før et SMTP-plugin er sat op."
+
+msgid "Preview"
+msgstr "Forhåndsvisning"
+
+msgid "The email is sent with your WooCommerce email design."
+msgstr "E-mailen sendes med dit WooCommerce e-maildesign."
+
+msgid "Subject:"
+msgstr "Emne:"
+
+msgid ""
+"The coupon code in the preview is an example. A new code is created when you"
+" send."
+msgstr ""
+"Rabatkoden i forhåndsvisningen er et eksempel. En ny kode oprettes, når du "
+"sender."
+
+msgid "Welcome to Comeback"
+msgstr "Velkommen til Comeback"
+
+msgid ""
+"In three short steps you will see who buys from you again, who is about to "
+"stop, and how to win them back."
+msgstr ""
+"I tre korte trin ser du, hvem der køber igen, hvem der er ved at stoppe, og "
+"hvordan du vinder dem tilbage."
+
+msgid "Reading your orders"
+msgstr "Læser dine ordrer"
+
+msgid ""
+"Comeback looks at your paid orders to learn how often each customer usually "
+"buys. This happens on your own website."
+msgstr ""
+"Comeback ser på dine betalte ordrer for at lære, hvor ofte hver kunde plejer"
+" at købe. Det sker på dit eget website."
+
+msgid "Starting…"
+msgstr "Starter…"
+
+msgid "Done. %s paid order read."
+msgid_plural "Done. %s paid orders read."
+msgstr[0] "Færdig. %s betalt ordre læst."
+msgstr[1] "Færdig. %s betalte ordrer læst."
+
+msgid "Your customers at a glance"
+msgstr "Dine kunder på et øjeblik"
+
+msgid "customers"
+msgstr "kunder"
+
+msgid "buy again"
+msgstr "køber igen"
+
+msgid "about to stop buying"
+msgstr "er ved at stoppe med at købe"
+
+msgid "Your numbers appear here when step 1 is done."
+msgstr "Dine tal vises her, når trin 1 er færdigt."
+
+msgid "Win back your first customer"
+msgstr "Vind din første kunde tilbage"
+
+msgid ""
+"Pick a customer, read the preview, send yourself a test, then send it. "
+"Nothing is ever sent without your click."
+msgstr ""
+"Vælg en kunde, læs forhåndsvisningen, send en test til dig selv, og send den"
+" så. Intet sendes uden dit klik."
+
+msgid "Win back %s"
+msgstr "Vind %s tilbage"
+
+msgid "Go to the overview"
+msgstr "Gå til overblikket"
+
+msgid "Set up the email first"
+msgstr "Sæt e-mailen op først"
+
+msgid ""
+"Nobody is overdue right now, which is good news. Comeback keeps watching and"
+" shows customers here as soon as they are late."
+msgstr ""
+"Ingen er forsinket lige nu, og det er gode nyheder. Comeback holder øje og "
+"viser kunderne her, så snart de er sent på den."
+
+msgid "Win-back email"
+msgstr "Vind-tilbage-e-mail"
+
+msgid ""
+"Write it like you would to a regular customer. Short and personal works "
+"best."
+msgstr ""
+"Skriv den, som du ville skrive til en fast kunde. Kort og personligt virker "
+"bedst."
+
+msgid "Subject"
+msgstr "Emne"
+
+msgid "Heading in the email"
+msgstr "Overskrift i e-mailen"
+
+msgid "Message"
+msgstr "Besked"
+
+msgid "You can use:"
+msgstr "Du kan bruge:"
+
+msgid ""
+"{coupon_block} becomes one sentence with the discount and code, or nothing "
+"when coupons are off. An unsubscribe link is always added at the bottom."
+msgstr ""
+"{coupon_block} bliver til én sætning med rabat og kode, eller ingenting når "
+"rabatkoder er slået fra. Et afmeldingslink tilføjes altid nederst."
+
+msgid "Personal coupon"
+msgstr "Personlig rabatkode"
+
+msgid ""
+"A small, time-limited thank you makes customers much more likely to come "
+"back."
+msgstr ""
+"En lille tidsbegrænset tak gør kunder langt mere tilbøjelige til at komme "
+"tilbage."
+
+msgid "Include a one-time coupon in the email"
+msgstr "Tilføj en engangsrabatkode i e-mailen"
+
+msgid "Discount type"
+msgstr "Rabattype"
+
+msgid "Percentage"
+msgstr "Procent"
+
+msgid "Fixed amount"
+msgstr "Fast beløb"
+
+msgid "Amount"
+msgstr "Beløb"
+
+msgid "Valid for (days)"
+msgstr "Gælder i (dage)"
+
+msgid ""
+"Each coupon works once, only for that customer's email address, and cannot "
+"be combined with other coupons."
+msgstr ""
+"Hver kode virker én gang, kun til kundens e-mailadresse, og kan ikke "
+"kombineres med andre rabatkoder."
+
+msgid "When is a customer at risk?"
+msgstr "Hvornår er en kunde i fare?"
+
+msgid ""
+"The defaults work for most shops. Change them only if your customers buy "
+"very often or very rarely."
+msgstr ""
+"Standardværdierne passer til de fleste butikker. Ret dem kun, hvis dine "
+"kunder køber meget ofte eller meget sjældent."
+
+msgid "At risk after (x usual gap)"
+msgstr "I fare efter (x normal pause)"
+
+msgid "But never before (days)"
+msgstr "Men aldrig før (dage)"
+
+msgid "Lost after (x usual gap)"
+msgstr "Tabt efter (x normal pause)"
+
+msgid "Or after (days)"
+msgstr "Eller efter (dage)"
+
+msgid "Best customers (top %)"
+msgstr "Bedste kunder (top %)"
+
+msgid ""
+"Example with the defaults: a customer who orders every 20 days is at risk "
+"after 30 days without an order, and lost after 80 days."
+msgstr ""
+"Eksempel med standardværdierne: en kunde, der bestiller hver 20. dag, er i "
+"fare efter 30 dage uden ordre og tabt efter 80 dage."
+
+msgid "Save settings"
+msgstr "Gem indstillinger"
+
+msgid "Save first, then send a test to see your changes."
+msgstr "Gem først, og send så en test for at se dine ændringer."
+
+msgid ""
+"No paying customers yet. Comeback starts working as soon as orders come in."
+msgstr ""
+"Ingen betalende kunder endnu. Comeback går i gang, så snart der kommer "
+"ordrer."
+
+msgid "Buy again"
+msgstr "Køber igen"
+
+msgid "Won back this month"
+msgstr "Vundet tilbage denne måned"
+
+msgid ""
+"%1$s repeat customer is overdue. Their usual next order is worth about %2$s."
+msgid_plural ""
+"%1$s repeat customers are overdue. Their usual next orders are worth about "
+"%2$s together."
+msgstr[0] ""
+"%1$s fast kunde er forsinket. Kundens næste ordre er normalt cirka %2$s "
+"værd."
+msgstr[1] ""
+"%1$s faste kunder er forsinkede. Deres næste ordrer er normalt cirka %2$s "
+"værd tilsammen."
+
+msgid "See who to win back"
+msgstr "Se hvem du kan vinde tilbage"
+
+msgid "No paying customers yet"
+msgstr "Ingen betalende kunder endnu"
+
+msgid "That is completely normal for a new shop. Here is what happens next:"
+msgstr "Det er helt normalt for en ny butik. Det sker der nu:"
+
+msgid ""
+"When customers pay for orders, Comeback picks them up automatically. You do "
+"not have to do anything."
+msgstr ""
+"Når kunder betaler for ordrer, opfanger Comeback dem automatisk. Du skal "
+"ikke gøre noget."
+
+msgid ""
+"After a customer's second order, Comeback knows how often they usually buy."
+msgstr ""
+"Efter en kundes anden ordre ved Comeback, hvor ofte kunden plejer at købe."
+
+msgid ""
+"If they are later than usual, they show up under \"At risk\", ready for a "
+"personal email."
+msgstr ""
+"Hvis de er senere end normalt, vises de under \"I fare\", klar til en "
+"personlig e-mail."
+
+msgid "Prepare your email in the meantime"
+msgstr "Forbered din e-mail imens"
+
+msgid "%s regular customer is about to stop buying."
+msgid_plural "%s regular customers are about to stop buying."
+msgstr[0] "%s fast kunde er ved at stoppe med at købe."
+msgstr[1] "%s faste kunder er ved at stoppe med at købe."
+
+msgid ""
+"Together they have bought for %1$s before. Their next orders are usually "
+"worth about %2$s."
+msgstr ""
+"Tilsammen har de købt for %1$s før. Deres næste ordrer er normalt cirka %2$s"
+" værd."
+
+msgid "See who they are"
+msgstr "Se hvem de er"
+
+msgid ""
+"People who have paid for at least one order. Recognised by email address, so"
+" guest orders count too."
+msgstr ""
+"Personer der har betalt for mindst én ordre. Genkendes på e-mailadresse, så "
+"gæsteordrer tæller også med."
+
+msgid "%s paid orders"
+msgstr "%s betalte ordrer"
+
+msgid "Share of customers with more than one paid order."
+msgstr "Andel af kunder med mere end én betalt ordre."
+
+msgid "%s repeat customers"
+msgstr "%s faste kunder"
+
+msgid "Value per customer"
+msgstr "Værdi pr. kunde"
+
+msgid "Average amount a customer has spent in total, after refunds."
+msgstr "Gennemsnitligt beløb en kunde har købt for i alt, efter refusioner."
+
+msgid "%s per order"
+msgstr "%s pr. ordre"
+
+msgid "Orders placed this month within 30 days after a win-back email."
+msgstr ""
+"Ordrer lagt denne måned inden for 30 dage efter en vind-tilbage-e-mail."
+
+msgid "%s customer came back"
+msgid_plural "%s customers came back"
+msgstr[0] "%s kunde kom tilbage"
+msgstr[1] "%s kunder kom tilbage"
+
+msgid "About to stop buying"
+msgstr "Ved at stoppe med at købe"
+
+msgid "Repeat customers who are well past the time they usually order again."
+msgstr ""
+"Faste kunder der er godt forbi det tidspunkt, hvor de plejer at bestille "
+"igen."
+
+msgid "See all %s"
+msgstr "Se alle %s"
+
+msgid ""
+"Nobody is overdue right now. Your repeat customers are ordering on time."
+msgstr "Ingen er forsinket lige nu. Dine faste kunder bestiller til tiden."
+
+msgid "Your customers"
+msgstr "Dine kunder"
+
+msgid "Grouped by how they buy."
+msgstr "Grupperet efter hvordan de køber."
+
+msgid "Buy again on their usual rhythm."
+msgstr "Køber igen i deres normale rytme."
+
+msgid "Overdue compared with their usual rhythm."
+msgstr "Forsinket i forhold til deres normale rytme."
+
+msgid "Have not ordered for a very long time."
+msgstr "Har ikke bestilt i meget lang tid."
+
+msgid "Ordered once, recently."
+msgstr "Har bestilt én gang, for nylig."
+
+msgid "Ordered once and never came back."
+msgstr "Har bestilt én gang og kom aldrig igen."
+
+msgid "The repeat customers who have spent the most. Worth looking after."
+msgstr "De faste kunder, der har købt mest. Værd at passe på."
+
+msgid "See all"
+msgstr "Se alle"
+
+msgid "Your best customers appear here once someone has ordered twice."
+msgstr "Dine bedste kunder vises her, når nogen har bestilt to gange."
+
+msgid "How Comeback decides who is at risk"
+msgstr "Sådan afgør Comeback, hvem der er i fare"
+
+msgid ""
+"It learns each customer's own rhythm from their orders. Someone who orders "
+"every 2 weeks and someone who orders twice a year are treated differently."
+msgstr ""
+"Den lærer hver kundes egen rytme ud fra deres ordrer. En der bestiller hver "
+"anden uge, og en der bestiller to gange om året, behandles forskelligt."
+
+msgid ""
+"A customer is \"at risk\" when they are %1$s times past their usual gap, and"
+" never earlier than %2$d days."
+msgstr ""
+"En kunde er \"i fare\", når de er %1$s gange forbi deres normale pause, og "
+"aldrig tidligere end %2$d dage."
+
+msgid ""
+"You send a personal email, with a one-time coupon if you like. If they order"
+" within 30 days, the sale is counted as won back."
+msgstr ""
+"Du sender en personlig e-mail, gerne med en engangsrabatkode. Bestiller de "
+"inden for 30 dage, tæller salget som vundet tilbage."
+
+msgid ""
+"Email sent. If the customer orders within 30 days, it shows up under \"Won "
+"back\"."
+msgstr ""
+"E-mail sendt. Bestiller kunden inden for 30 dage, vises det under \"Vundet "
+"tilbage\"."
+
+msgid "Settings saved."
+msgstr "Indstillinger gemt."
+
+msgid "Customer data updated from your orders."
+msgstr "Kundedata opdateret fra dine ordrer."
+
+msgid "The customer can receive win-back emails again."
+msgstr "Kunden kan få vind-tilbage-e-mails igen."
+
+msgid ""
+"Test email sent to you. Check your inbox (and the spam folder, just in "
+"case)."
+msgstr ""
+"Test-e-mail sendt til dig. Tjek din indbakke (og spam-mappen for en "
+"sikkerheds skyld)."
+
+msgid "Win back customers for WooCommerce"
+msgstr "Vind kunder tilbage til WooCommerce"
+
+msgid "Read all paid orders again"
+msgstr "Læs alle betalte ordrer igen"
+
+msgid "Update from orders"
+msgstr "Opdatér fra ordrer"
+
+msgid "Comeback sections"
+msgstr "Comeback-sektioner"
+
+msgid ""
+"Reading your orders in the background (%s so far). The numbers fill in over "
+"the next few minutes."
+msgstr ""
+"Læser dine ordrer i baggrunden (%s indtil videre). Tallene fyldes ud i løbet"
+" af de næste minutter."
+
+msgid ""
+"All numbers are calculated on your own website from paid WooCommerce orders."
+" Nothing is sent to Secherit."
+msgstr ""
+"Alle tal beregnes på dit eget website ud fra betalte WooCommerce-ordrer. "
+"Intet sendes til Secherit."
+
+msgid "Help & support"
+msgstr "Hjælp og support"
+
+msgid "Action"
+msgstr "Handling"
+
+msgid "%s day ago"
+msgid_plural "%s days ago"
+msgstr[0] "%s dag siden"
+msgstr[1] "%s dage siden"
+
+msgid "%s days later than usual"
+msgstr "%s dage senere end normalt"
+
+msgid "%s order"
+msgid_plural "%s orders"
+msgstr[0] "%s ordre"
+msgstr[1] "%s ordrer"
+
+msgid ""
+"Emails customers automatically when they are overdue compared with their own"
+" rhythm."
+msgstr ""
+"Mailer automatisk kunder, når de er forsinkede i forhold til deres egen "
+"rytme."
+
+msgid "Follow-up"
+msgstr "Opfølgning"
+
+msgid ""
+"A friendly reminder if they did not order after the win-back email. Sent "
+"once."
+msgstr ""
+"En venlig påmindelse, hvis de ikke bestilte efter vind-tilbage-e-mailen. "
+"Sendes én gang."
+
+msgid "Thank you for ordering again"
+msgstr "Tak fordi du handlede igen"
+
+msgid ""
+"Sent the day after a customer's second order. Turns a new customer into a "
+"regular."
+msgstr ""
+"Sendes dagen efter en kundes anden ordre. Gør en ny kunde til en fast kunde."
+
+msgid "VIP thank-you"
+msgstr "VIP-tak"
+
+msgid "A thank-you to your best customers, at most once a year."
+msgstr "En tak til dine bedste kunder, højst én gang om året."
+
+msgid "Bought once"
+msgstr "Købt én gang"
+
+msgid "A friendly hello to customers who bought once and never came back."
+msgstr "En venlig hilsen til kunder, der købte én gang og aldrig kom igen."
+
+msgid "Preview of Comeback Premium."
+msgstr "Forhåndsvisning af Comeback Premium."
+
+msgid "This is how it looks. Nothing on this page can be changed or sent."
+msgstr "Sådan ser det ud. Intet på denne side kan ændres eller sendes."
+
+msgid "Learn more about Premium"
+msgstr "Læs mere om Premium"
+
+msgid "What Premium would do in your shop"
+msgstr "Det ville Premium gøre i din butik"
+
+msgid "Calculated from your own orders right now. Nothing is sent."
+msgstr "Beregnet ud fra dine egne ordrer lige nu. Intet sendes."
+
+msgid "win-back emails to regular customers who are overdue"
+msgstr "vind-tilbage-e-mails til faste kunder, der er forsinkede"
+
+msgid "emails to customers who bought once and never came back"
+msgstr "e-mails til kunder, der købte én gang og aldrig kom igen"
+
+msgid "thank-you emails to your best customers"
+msgstr "tak-e-mails til dine bedste kunder"
+
+msgid ""
+"That is %1$s emails, sent automatically within your limits. The overdue "
+"customers alone usually order for about %2$s."
+msgstr ""
+"Det er %1$s e-mails, sendt automatisk inden for dine grænser. Alene de "
+"forsinkede kunder bestiller normalt for cirka %2$s."
+
+msgid "Automations"
+msgstr "Automatiseringer"
+
+msgid ""
+"Premium checks every hour and sends the right email at the right time, "
+"within your daily limit and sending hours."
+msgstr ""
+"Premium tjekker hver time og sender den rigtige e-mail på det rigtige "
+"tidspunkt, inden for din daglige grænse og dine sendetider."
+
+msgid ""
+"Also included: one-time coupons, A/B testing of subject lines, a live email "
+"preview, safety limits (max emails per day, quiet hours, no weekends, "
+"excluded customers), a weekly report and a monthly \"won back\" report by "
+"email."
+msgstr ""
+"Også inkluderet: engangsrabatkoder, A/B-test af emnelinjer, live "
+"forhåndsvisning af e-mails, sikkerhedsgrænser (maks. e-mails pr. dag, stille"
+" timer, ingen weekender, udelukkede kunder), en ugentlig rapport og en "
+"månedlig \"vundet tilbage\"-rapport på e-mail."
+
+msgid "Results"
+msgstr "Resultater"
+
+msgid "Example: what came back in 30 days."
+msgstr "Eksempel: hvad der kom tilbage på 30 dage."
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Sent"
+msgstr "Sendt"
+
+msgid "Came back"
+msgstr "Kom tilbage"
+
+msgid "Revenue"
+msgstr "Omsætning"
+
+msgid "See Comeback Premium"
+msgstr "Se Comeback Premium"
+
+msgid "Customers about to stop buying"
+msgstr "Kunder der er ved at stoppe med at købe"
+
+msgid ""
+"Sorted by how much they have spent. Click \"Win back\" to preview and send a"
+" personal email."
+msgstr ""
+"Sorteret efter hvor meget de har købt for. Klik \"Vind tilbage\" for at se "
+"og sende en personlig e-mail."
+
+msgid ""
+"Want this to run by itself? Comeback Premium emails at-risk customers "
+"automatically, follows up and sends you a weekly report."
+msgstr ""
+"Skal det køre af sig selv? Comeback Premium mailer automatisk kunder i fare,"
+" følger op og sender dig en ugentlig rapport."
+
+msgid "Learn more"
+msgstr "Læs mere"
+
+msgid "I only needed it for a short time"
+msgstr "Jeg havde kun brug for det i kort tid"
+
+msgid "Anything we could have done better? (optional)"
+msgstr "Kunne vi have gjort noget bedre? (valgfrit)"
+
+msgid "It did not work as expected"
+msgstr "Det virkede ikke som forventet"
+
+msgid "What happened? Error messages are especially helpful."
+msgstr "Hvad skete der? Fejlbeskeder er særligt nyttige."
+
+msgid "It was difficult to set up or understand"
+msgstr "Det var svært at sætte op eller forstå"
+
+msgid "Which part was unclear?"
+msgstr "Hvilken del var uklar?"
+
+msgid "It is missing a feature I need"
+msgstr "Der mangler en funktion, jeg har brug for"
+
+msgid "Which feature would you like to see?"
+msgstr "Hvilken funktion vil du gerne have?"
+
+msgid "I found a better alternative"
+msgstr "Jeg fandt et bedre alternativ"
+
+msgid "Which plugin or service are you switching to?"
+msgstr "Hvilket plugin eller hvilken tjeneste skifter du til?"
+
+msgid "Other"
+msgstr "Andet"
+
+msgid "Please tell us a little more."
+msgstr "Fortæl os gerne lidt mere."
+
+msgid "Quick feedback before you go"
+msgstr "Hurtig feedback før du går"
+
+msgid ""
+"Why are you deactivating Comeback? Your answer helps us improve the plugin."
+msgstr ""
+"Hvorfor deaktiverer du Comeback? Dit svar hjælper os med at gøre pluginet "
+"bedre."
+
+msgid "Reason for deactivating"
+msgstr "Årsag til deaktivering"
+
+msgid "Details"
+msgstr "Detaljer"
+
+msgid ""
+"If you send feedback, we receive your answer, the plugin, WordPress and PHP "
+"versions, your language and whether your orders were read. Your site address"
+" and email address are not sent."
+msgstr ""
+"Hvis du sender feedback, modtager vi dit svar, versioner af pluginet, "
+"WordPress og PHP, dit sprog og om dine ordrer blev læst. Din websiteadresse "
+"og e-mailadresse sendes ikke."
+
+msgid "Cancel"
+msgstr "Annullér"
+
+msgid "Skip & deactivate"
+msgstr "Spring over og deaktivér"
+
+msgid "Send & deactivate"
+msgstr "Send og deaktivér"
+
+msgid ""
+"We use your order history (number of orders, amount spent and order dates) "
+"to understand when you usually shop with us. If you have not ordered for "
+"longer than usual, we may send you an email with a personal discount code. "
+"Every email has a link to stop these emails. This data stays on our website "
+"and is not shared with others."
+msgstr ""
+"Vi bruger din ordrehistorik (antal ordrer, købt beløb og ordredatoer) til at"
+" forstå, hvornår du plejer at handle hos os. Har du ikke bestilt i længere "
+"tid end normalt, sender vi dig måske en e-mail med en personlig rabatkode. "
+"Hver e-mail har et link til at stoppe disse e-mails. Dataene bliver på vores"
+" website og deles ikke med andre."
+
+msgid "Comeback customer insights"
+msgstr "Comeback-kundeindsigt"
+
+msgid "Amount spent"
+msgstr "Købt for"
+
+msgid "First order"
+msgstr "Første ordre"
+
+msgid "Last win-back email"
+msgstr "Seneste vind-tilbage-e-mail"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "No"
+msgstr "Nej"
+
+msgid "We miss you at {store_name}"
+msgstr "Vi savner dig hos {store_name}"
+
+msgid "It has been a while, {first_name}"
+msgstr "Det er et stykke tid siden, {first_name}"
+
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"It has been a while since your last order with us, and we wanted to say thank you for being a customer.\n"
+"\n"
+"{coupon_block}\n"
+"\n"
+"We would love to see you again.\n"
+"\n"
+"Best wishes,\n"
+"{store_name}"
+msgstr ""
+"Hej {first_name},\n"
+"\n"
+"Det er et stykke tid siden din sidste ordre hos os, og vi ville gerne sige tak, fordi du er kunde.\n"
+"\n"
+"{coupon_block}\n"
+"\n"
+"Vi glæder os til at se dig igen.\n"
+"\n"
+"Venlig hilsen\n"
+"{store_name}"
+
+msgid "Click the button to stop receiving these emails from %s."
+msgstr "Klik på knappen for at stoppe disse e-mails fra %s."
+
+msgid "Yes, unsubscribe"
+msgstr "Ja, afmeld"
+
+msgid "Stop these emails?"
+msgstr "Stop disse e-mails?"
